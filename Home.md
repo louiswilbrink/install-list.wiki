@@ -18,9 +18,21 @@
 
 ## Homebrew Packages
 
-- Node Version Manager (https://github.com/creationix/nvm)
+- Node Version Manager (`https://github.com/creationix/nvm`)
 - PostgreSQL
 - Redis
 - MySQL
 - MongoDB
 - OpenSSL
+
+## Command Line
+
+- `ssh`
+- `scp`
+
+## NPM Global packages
+
+- Commitizen (`https://github.com/commitizen/cz-cli`)
+- TypeScript
+- Sequelize-CLI
+- Angular-CLI (`https://github.com/angular/angular-cli`)

@@ -2,18 +2,25 @@
 
 ## Programs
 
-- iTerm (https://www.iterm2.com)
+- iTerm (`https://www.iterm2.com`)
 - Adobe CC
   - PhotoShop
   - Illustrator
   - Acrobat
 - Evernote
 - Dropbox
-- Spectacle (https://www.spectacleapp.com)
-- GitHub Desktop (https://desktop.github.com)
+- Spectacle (`https://www.spectacleapp.com`)
+- GitHub Desktop (`https://desktop.github.com`)
+- LICEcap (`http://www.cockos.com/licecap/`)
+- ScanSnap
+- Sketch
+- Skype
+- Steam (`http://store.steampowered.com/`)
 
 ## App Store
 
+- XCode
+- Slack
 - Flycut (Cut & Paste Manager)
 
 ## Homebrew Packages
@@ -24,6 +31,8 @@
 - MySQL
 - MongoDB
 - OpenSSL
+- Chrome
+- Firefox
 
 ## Command Line
 
@@ -32,7 +41,7 @@
 
 ## NPM Global packages
 
-- Commitizen (`https://github.com/commitizen/cz-cli`)
 - TypeScript
-- Sequelize-CLI
 - Angular-CLI (`https://github.com/angular/angular-cli`)
+- Sequelize-CLI
+- Commitizen (`https://github.com/commitizen/cz-cli`)

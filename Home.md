@@ -7,7 +7,6 @@
   - PhotoShop
   - Illustrator
   - Acrobat
-- Evernote
 - Dropbox
 - Spectacle (`https://www.spectacleapp.com`)
 - GitHub Desktop (`https://desktop.github.com`)
@@ -20,6 +19,7 @@
 ## App Store
 
 - XCode
+- Evernote
 - Slack
 - Flycut (Cut & Paste Manager)
 

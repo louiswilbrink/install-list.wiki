@@ -3,6 +3,8 @@
 ## Programs
 
 - iTerm (`https://www.iterm2.com`)
+- Chrome
+- Firefox
 - Adobe CC
   - PhotoShop
   - Illustrator
@@ -31,13 +33,10 @@
 - MySQL
 - MongoDB
 - OpenSSL
-- Chrome
-- Firefox
 
-## Command Line
+## Github
 
-- `ssh`
-- `scp`
+- Vundle (https://github.com/VundleVim/Vundle.vim)
 
 ## NPM Global packages
 
